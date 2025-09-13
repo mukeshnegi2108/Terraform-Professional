@@ -1,4 +1,4 @@
-# Terraform Professional: Section 5
+# Terraform Professional: Domain 6
 
 **This Sction provides a comprehensive overview of HashiCorp Cloud Platform (HCP) Terraform, covering its core concepts, organizational structure, workflows (GUI, VCS, and CLI-driven), variable management, policy enforcement with Sentinel, and practical recommendations for production use. This section is designed to help you understand how to leverage HCP Terraform for collaborative, automated, and scalable infrastructure management in both learning and real-world environments.**
 

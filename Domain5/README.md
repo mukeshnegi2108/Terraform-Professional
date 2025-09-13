@@ -1,4 +1,4 @@
-# Terraform Professional: Section 4
+# Terraform Professional: Domain 5
 
 This section covers advanced AWS provider usage in Terraform, including credential management, multi-account and multi-region setups, tagging strategies, role assumption, provider version locking, and debugging techniques. Use this as a reference for production-grade Terraform workflows with AWS.
 

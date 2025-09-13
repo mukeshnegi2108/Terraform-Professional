@@ -1,4 +1,4 @@
-# Terraform Professional: Section 3
+# Terraform Professional: Domain 4
 
 ## Develop Collaborative Terraform Workflows
 

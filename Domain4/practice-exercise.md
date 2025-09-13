@@ -1,4 +1,4 @@
-# Terraform Professional: Section 3 - Practice Exercises
+# Terraform Professional: Domain 4 - Practice Exercises
 
 ---
 

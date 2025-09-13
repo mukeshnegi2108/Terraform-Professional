@@ -1,4 +1,4 @@
-# Terraform Professional: Section 2
+# Terraform Professional: Domain 3
 
 ## Table of Contents
 

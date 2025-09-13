@@ -1,4 +1,4 @@
-# Terraform Professional: Section 1 - Practice Exercises
+# Terraform Professional: Domain 2 - Practice Exercises
 
 ##############################
 # 1. String Handling Exercise

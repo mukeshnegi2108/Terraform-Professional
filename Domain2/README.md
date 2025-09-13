@@ -1,4 +1,4 @@
-# Terraform Professional: Section 1
+# Terraform Professional: Domain 2
 
 A comprehensive guide to advanced Terraform concepts, including string handling, data types, meta-arguments, validation, and dynamic resource creation.
 
