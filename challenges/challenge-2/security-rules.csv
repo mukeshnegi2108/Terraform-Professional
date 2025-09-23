@@ -1,0 +1,22 @@
+environment,security_group,rule_type,protocol,from_port,to_port,source_cidr,description
+dev,web-sg,ingress,tcp,80,80,0.0.0.0/0,HTTP traffic
+dev,web-sg,ingress,tcp,443,443,0.0.0.0/0,HTTPS traffic
+dev,web-sg,ingress,tcp,22,22,10.0.0.0/8,SSH access
+dev,app-sg,ingress,tcp,8080,8080,10.0.0.0/16,App traffic from web tier
+dev,app-sg,ingress,tcp,22,22,10.0.0.0/8,SSH access
+dev,db-sg,ingress,tcp,3306,3306,10.0.0.0/16,MySQL traffic from app tier
+dev,db-sg,ingress,tcp,22,22,10.0.0.0/8,SSH access
+staging,web-sg,ingress,tcp,80,80,0.0.0.0/0,HTTP traffic
+staging,web-sg,ingress,tcp,443,443,0.0.0.0/0,HTTPS traffic
+staging,web-sg,ingress,tcp,22,22,192.168.1.0/24,SSH access from office
+staging,app-sg,ingress,tcp,8080,8080,10.1.0.0/16,App traffic from web tier
+staging,app-sg,ingress,tcp,22,22,192.168.1.0/24,SSH access from office
+staging,db-sg,ingress,tcp,3306,3306,10.1.0.0/16,MySQL traffic from app tier
+staging,db-sg,ingress,tcp,22,22,192.168.1.0/24,SSH access from office
+prod,web-sg,ingress,tcp,80,80,0.0.0.0/0,HTTP traffic
+prod,web-sg,ingress,tcp,443,443,0.0.0.0/0,HTTPS traffic
+prod,web-sg,ingress,tcp,22,22,192.168.1.0/24,SSH access from office only
+prod,app-sg,ingress,tcp,8080,8080,10.2.0.0/16,App traffic from web tier
+prod,app-sg,ingress,tcp,22,22,192.168.1.0/24,SSH access from office only
+prod,db-sg,ingress,tcp,3306,3306,10.2.0.0/16,MySQL traffic from app tier
+prod,db-sg,ingress,tcp,22,22,192.168.1.0/24,SSH access from office only
