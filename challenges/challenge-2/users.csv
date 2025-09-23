@@ -1,0 +1,14 @@
+username,environment,permissions,group_name,department
+john.doe,dev,admin,developers,engineering
+jane.smith,dev,read-write,developers,engineering
+bob.johnson,dev,read-only,qa-team,quality-assurance
+alice.wilson,staging,admin,staging-admins,engineering
+charlie.brown,staging,read-write,staging-users,engineering
+diana.prince,staging,read-only,qa-team,quality-assurance
+steve.rogers,prod,admin,prod-admins,engineering
+natasha.romanoff,prod,read-write,prod-users,engineering
+bruce.banner,prod,read-only,monitoring-team,operations
+tony.stark,prod,admin,prod-admins,engineering
+pepper.potts,dev,read-only,finance-team,finance
+happy.hogan,staging,read-only,security-team,security
+nick.fury,prod,admin,security-admins,security
